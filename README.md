@@ -1,6 +1,6 @@
 # Bhagiradh Elishetty
 
-DevOps / AWS Cloud Support Engineer focused on cloud support, SRE, and platform engineering.
+DevOps Engineer | AWS Certified Solutions Architect – Associate | SRE & Cloud Support
 
 ## About
 
